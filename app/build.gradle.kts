@@ -6,6 +6,7 @@ plugins {
 android {
     namespace = "com.kapish.localai"
     compileSdk = 35
+    ndkVersion = "27.3.13750724"
 
     defaultConfig {
         applicationId = "com.kapish.localai"
@@ -35,7 +36,7 @@ android {
     externalNativeBuild {
         cmake {
             path = file("src/main/cpp/CMakeLists.txt")
-            version = "3.31.6"
+            version = "3.31.5"
         }
     }
 
